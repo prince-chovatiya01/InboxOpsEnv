@@ -1,0 +1,17 @@
+name: InboxOpsEnv
+
+description: AI agent environment for enterprise email triage and prioritization
+
+observation_space:
+  emails: list
+  agent_capacity: int
+  time: int
+
+action_space:
+  action_type: [respond, escalate, ignore]
+  email_id: string
+
+tasks:
+  - easy
+  - medium
+  - hard
